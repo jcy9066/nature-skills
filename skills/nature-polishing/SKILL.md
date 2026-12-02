@@ -1,9 +1,16 @@
 ---
 name: nature-polishing
-description: Polish, translate, or tighten existing academic prose while preserving facts, terminology, and evidence boundaries. Use for 论文润色、学术翻译、正文精简, or manuscript LaTeX layout fixes. Use nature-writing when the main task is drafting new sections or rebuilding the manuscript argument.
+description: Polish, translate, or tighten existing academic prose while preserving facts, terminology, and evidence boundaries. Use for 논문 교정, 학술 번역, 본문 압축, or manuscript LaTeX layout fixes. Use nature-writing when the main task is drafting new sections or rebuilding the manuscript argument.
 ---
 
 # Nature-Style Academic Polishing — Router
+
+## Language policy (English and Korean)
+
+- Support English (`en`) and Korean (`ko`) for user-facing analysis, explanations, and instructions. Follow the explicitly requested supported language; otherwise infer from the user's request, not from quoted source material. Default to English for ambiguous requests.
+- Keep publication-ready manuscript prose, figure labels and formal reviewer correspondence in academic English unless the user explicitly requests a Korean draft. Explanatory feedback follows the interaction language.
+- Preserve technical names, identifiers, formulas, quotations, citations, DOI and source evidence. Do not translate or invent source metadata. Use natural, formal Korean prose (존댓말), retaining established English technical terms where appropriate.
+- These language rules change presentation only; all evidence, verification, routing and output-format gates remain in force. Do not select a Chinese output mode.
 
 ## Routing protocol
 
@@ -21,7 +28,7 @@ For each axis in the manifest, decide the value using the manifest's `detect:` h
 
 - `paper_type` — research / methods / hypothesis / algorithmic / review. Default: research.
 - `section` — abstract / intro / results / discussion / conclusion / title / methods. May be multiple. Ask the user if it is ambiguous and matters for the polish.
-- `language` — en or zh-to-en. Detect from the draft itself.
+- `language` — en or ko-to-en. Detect from the draft itself.
 - `journal` — nature / nat-comms / nat-mach-intell / generic. Default:
   generic. Use `nature` only for flagship Nature, `nat-comms` for Nature
   Communications and `nat-mach-intell` for Nature Machine Intelligence (NMI).
@@ -87,7 +94,7 @@ revision, load
 
 For a whole-manuscript consistency audit or evidence of drift across passages, load `../nature-shared/core/consistency-sweep.md`. Local follow-up edits require checking the affected terms, numbers, and claims, not restarting a full audit solely because this is another editing round. After corrections, recheck affected occurrences and dependent claims; broaden the sweep when new discrepancies warrant it.
 
-**Layout/typesetting (排版) requests are different.** If the user asks to fix
+**Layout/typesetting requests are different.** If the user asks to fix
 *placement* rather than wording — loose/sparse pages, stranded headings, figures
 that don't fill the page or split across pages, "Float too large", multi-panel
 arrangement, sparse Supplementary Information — skip the prose axes (paper_type,
