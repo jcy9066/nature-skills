@@ -1,9 +1,16 @@
 ---
 name: nature-writing
-description: Draft or restructure scientific manuscript arguments, sections, and initial-submission materials from author-provided evidence. Use for 论文写作、章节起草、论证重构、正文压缩、首次投稿材料. Use nature-polishing for language-only edits to existing prose and nature-response for post-decision correspondence.
+description: Draft or restructure scientific manuscript arguments, sections, and initial-submission materials from author-provided evidence. Use for 논문 작성, 섹션 초안, 논리 재구성, 본문 압축, 최초 투고 자료. Use nature-polishing for language-only edits to existing prose and nature-response for post-decision correspondence.
 ---
 
 # Nature-Style Scientific Writing — Router
+
+## Language policy (English and Korean)
+
+- Support English (`en`) and Korean (`ko`) for user-facing analysis, explanations, and instructions. Follow the explicitly requested supported language; otherwise infer from the user's request, not from quoted source material. Default to English for ambiguous requests.
+- Keep publication-ready manuscript prose, figure labels and formal reviewer correspondence in academic English unless the user explicitly requests a Korean draft. Explanatory feedback follows the interaction language.
+- Preserve technical names, identifiers, formulas, quotations, citations, DOI and source evidence. Do not translate or invent source metadata. Use natural, formal Korean prose (존댓말), retaining established English technical terms where appropriate.
+- These language rules change presentation only; all evidence, verification, routing and output-format gates remain in force. Do not select a Chinese output mode.
 
 ## Routing protocol
 
@@ -22,7 +29,7 @@ For each axis in the manifest, decide the value using the manifest's `detect:` h
 - `task` — manuscript / submission-package. Use `submission-package` for first-submission materials, never for revision correspondence.
 - `paper_type` — research / methods / hypothesis / algorithmic / review. Default: research.
 - `section` — abstract / intro / related-work / method / experiments / discussion / conclusion / title. May be multiple. Ask the user if it is ambiguous and matters for the draft.
-- `language` — en or zh-to-en. Detect from the user's notes themselves.
+- `language` — en or ko-to-en. Detect from the user's notes themselves.
 - `journal` — nature / nature-family / nat-comms / nat-mach-intell / generic.
   Default: generic. Use `nature` only for the flagship journal Nature,
   `nat-comms` for Nature Communications, `nat-mach-intell` for Nature Machine

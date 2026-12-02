@@ -2,8 +2,8 @@
 name: nature-paper-xray
 description: >-
   Read one supplied paper closely enough to reconstruct how its authors actually got there, rather
-  than restating what the abstract claims. Use for 精读论文, 讲透这篇论文, 把这篇读懂, 作者为什么这么设计,
-  这个公式怎么推出来的, paper x-ray, and deep single-paper comprehension before building on,
+  than restating what the abstract claims. Use for 논문 심층 분석, 설계 의도 분석,
+  수식 유도 설명, paper x-ray, and deep single-paper comprehension before building on,
   reviewing, presenting, or citing that paper. Recovers the real starting point and the bet the
   authors placed, separates load-bearing design from decoration, grounds each key formula in a
   worked micro-example with concrete numbers, and checks how far the evidence actually reaches,
@@ -12,6 +12,13 @@ description: >-
 ---
 
 # Nature Paper X-Ray
+
+## Language policy (English and Korean)
+
+- Support English (`en`) and Korean (`ko`) for user-facing analysis, explanations, and instructions. Follow the explicitly requested supported language; otherwise infer from the user's request, not from quoted source material. Default to English for ambiguous requests.
+- Keep publication-ready manuscript prose, figure labels and formal reviewer correspondence in academic English unless the user explicitly requests a Korean draft. Explanatory feedback follows the interaction language.
+- Preserve technical names, identifiers, formulas, quotations, citations, DOI and source evidence. Do not translate or invent source metadata. Use natural, formal Korean prose (존댓말), retaining established English technical terms where appropriate.
+- These language rules change presentation only; all evidence, verification, routing and output-format gates remain in force. Do not select a Chinese output mode.
 
 Read a paper the way a researcher explains it at a whiteboard to a colleague: what the authors saw, why they believed it, where they hesitated, what they gave up, and which numbers would change the conclusion.
 
@@ -55,7 +62,7 @@ Reading emphasis shifts with the paper type. Load `../nature-shared/core/paper-t
 
 ## Output discipline
 
-- Write in the language the user is using. A Chinese request produces Chinese prose with English technical terms preserved exactly.
+- Write in the language the user is using. A Korean request produces Korean prose with English technical terms preserved exactly.
 - Quote the source only where an anchor requires it; do not reproduce the paper at length.
 - Formulas use `$...$` inline and `$$...$$` on their own line. Never place a formula in backticks or a code block.
 - A long paper is not a reason to degrade the output into a summary. If the reading is incomplete, say where it stopped.

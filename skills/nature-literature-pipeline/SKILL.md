@@ -13,6 +13,13 @@ metadata:
 
 # Nature Literature Pipeline
 
+## Language policy (English and Korean)
+
+- Support English (`en`) and Korean (`ko`) for user-facing analysis, explanations, and instructions. Follow the explicitly requested supported language; otherwise infer from the user's request, not from quoted source material. Default to English for ambiguous requests.
+- Keep publication-ready manuscript prose, figure labels and formal reviewer correspondence in academic English unless the user explicitly requests a Korean draft. Explanatory feedback follows the interaction language.
+- Preserve technical names, identifiers, formulas, quotations, citations, DOI and source evidence. Do not translate or invent source metadata. Use natural, formal Korean prose (존댓말), retaining established English technical terms where appropriate.
+- These language rules change presentation only; all evidence, verification, routing and output-format gates remain in force. Do not select a Chinese output mode.
+
 A complete, production-tested automated literature pipeline. Not just "search for papers" — it's a structured engine that scores, classifies, reads, delivers, and archives research papers daily.
 
 ## What It Does
@@ -70,7 +77,7 @@ The skill is organized in two layers:
 
 All domain-specific content is configurable:
 
-- **Keywords** — your research keywords (English + Chinese)
+- **Keywords** — your research keywords (English + Korean)
 - **Scoring weights** — adjust the six dimensions for your field
 - **Classification rules** — define your own tier system (A-E or custom)
 - **Delivery target** — Feishu group, Telegram channel, email, etc.

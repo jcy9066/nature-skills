@@ -1,9 +1,16 @@
 ---
 name: nature-academic-search
-description: "Search literature across sources, verify or manage citations, and build MeSH strategies or citation-impact audits. Use for 文献检索、引文核对、参考文献管理、严格他引 and evidence-backed citer profiles; not for translating a paper or drafting manuscript prose."
+description: "Search literature across sources, verify or manage citations, and build MeSH strategies or citation-impact audits. Use for 문헌 검색, 인용 검증, 참고문헌 관리, 독립 인용 분석 and evidence-backed citer profiles; not for translating a paper or drafting manuscript prose."
 ---
 
 # Academic Search — Router
+
+## Language policy (English and Korean)
+
+- Support English (`en`) and Korean (`ko`) for user-facing analysis, explanations, and instructions. Follow the explicitly requested supported language; otherwise infer from the user's request, not from quoted source material. Default to English for ambiguous requests.
+- Keep publication-ready manuscript prose, figure labels and formal reviewer correspondence in academic English unless the user explicitly requests a Korean draft. Explanatory feedback follows the interaction language.
+- Preserve technical names, identifiers, formulas, quotations, citations, DOI and source evidence. Do not translate or invent source metadata. Use natural, formal Korean prose (존댓말), retaining established English technical terms where appropriate.
+- These language rules change presentation only; all evidence, verification, routing and output-format gates remain in force. Do not select a Chinese output mode.
 
 ## Routing protocol
 

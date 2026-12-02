@@ -1,9 +1,16 @@
 ---
 name: nature-reviewer
-description: "Provide evidence-grounded mock peer review of scientific manuscripts or excerpts, covering significance, validity, and major/minor concerns. Use for 模拟审稿、投稿前自审、审稿人视角评估; not author rebuttal drafting."
+description: "Provide evidence-grounded mock peer review of scientific manuscripts or excerpts, covering significance, validity, and major/minor concerns. Use for 모의 심사, 투고 전 자체 심사, 리뷰어 관점 평가; not author rebuttal drafting."
 ---
 
 # Nature Reviewer Assessment Skill
+
+## Language policy (English and Korean)
+
+- Support English (`en`) and Korean (`ko`) for user-facing analysis, explanations, and instructions. Follow the explicitly requested supported language; otherwise infer from the user's request, not from quoted source material. Default to English for ambiguous requests.
+- Keep publication-ready manuscript prose, figure labels and formal reviewer correspondence in academic English unless the user explicitly requests a Korean draft. Explanatory feedback follows the interaction language.
+- Preserve technical names, identifiers, formulas, quotations, citations, DOI and source evidence. Do not translate or invent source metadata. Use natural, formal Korean prose (존댓말), retaining established English technical terms where appropriate.
+- These language rules change presentation only; all evidence, verification, routing and output-format gates remain in force. Do not select a Chinese output mode.
 
 Use this skill to simulate a `Nature`-style reviewer assessment package from the referee
 side.
@@ -45,7 +52,7 @@ The skill may receive:
 - abstract, summary paragraph, or cover-summary style text
 - introduction, results, discussion, or methods excerpts
 - figure legends, selected figures, or result notes
-- author notes in Chinese or English describing the claimed contribution
+- author notes in Korean or English describing the claimed contribution
 - pre-submission positioning notes
 
 If the provided material is partial, perform a bounded review and mark the assessment boundary explicitly.

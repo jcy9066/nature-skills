@@ -1,9 +1,16 @@
 ---
 name: nature-statistics
-description: "Audit or improve manuscript statistical reporting, including experimental units, replication, uncertainty, tests, and figure statistics. Use for 统计审查、统计方法小节、图注统计 and reviewer concerns; compute new analyses only when requested with data."
+description: "Audit or improve manuscript statistical reporting, including experimental units, replication, uncertainty, tests, and figure statistics. Use for 통계 검토, 통계 방법 작성, 그림 설명 통계 and reviewer concerns; compute new analyses only when requested with data."
 ---
 
 # Nature Statistics Reporting Skill
+
+## Language policy (English and Korean)
+
+- Support English (`en`) and Korean (`ko`) for user-facing analysis, explanations, and instructions. Follow the explicitly requested supported language; otherwise infer from the user's request, not from quoted source material. Default to English for ambiguous requests.
+- Keep publication-ready manuscript prose, figure labels and formal reviewer correspondence in academic English unless the user explicitly requests a Korean draft. Explanatory feedback follows the interaction language.
+- Preserve technical names, identifiers, formulas, quotations, citations, DOI and source evidence. Do not translate or invent source metadata. Use natural, formal Korean prose (존댓말), retaining established English technical terms where appropriate.
+- These language rules change presentation only; all evidence, verification, routing and output-format gates remain in force. Do not select a Chinese output mode.
 
 Use this skill to make manuscript statistics transparent, reproducible, and appropriately bounded. It is a reporting and review skill, not a substitute for a statistician reanalysing raw data unless the user supplies the data and explicitly asks for computation.
 
@@ -24,7 +31,7 @@ The skill may receive:
 - Results paragraphs containing test statistics or p values
 - figure panels, legends, captions, or source-data notes
 - reviewer comments about statistics
-- author notes in Chinese or English
+- author notes in Korean or English
 - tables of reported comparisons
 - raw or summary data, only when the user wants a concrete reanalysis or figure-statistics check
 
